@@ -1,0 +1,1380 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#fbf9f5" />
+    <meta
+      name="description"
+      content="Join us to celebrate Leo's first birthday — a year of giggles, little adventures, and big love."
+    />
+    <title>Leo is ONE! | Wild &amp; ONEderful</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Epilogue:wght@500;600;700&family=Quicksand:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        color-scheme: light;
+        --paper: #fbf9f5;
+        --white: #fff;
+        --cream: #f5f3ef;
+        --cream-deep: #efeeea;
+        --ink: #1b1c1a;
+        --muted: #596057;
+        --sage: #436548;
+        --sage-dark: #345239;
+        --sage-pale: #e4eee2;
+        --honey: #fdbe50;
+        --honey-pale: #fff1d2;
+        --coral: #97451e;
+        --line: #e8e3d9;
+        --shadow: 0 12px 32px rgb(78 62 38 / 8%);
+        --display: "Epilogue", sans-serif;
+        --body: "Quicksand", sans-serif;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 6rem;
+      }
+
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font: 500 1rem/1.65 var(--body);
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      button,
+      input,
+      select,
+      textarea {
+        font: inherit;
+      }
+
+      button,
+      a,
+      input,
+      select,
+      textarea {
+        -webkit-tap-highlight-color: transparent;
+      }
+
+      img {
+        display: block;
+        max-width: 100%;
+      }
+
+      :focus-visible {
+        outline: 3px solid #8eaa86;
+        outline-offset: 3px;
+      }
+
+      .skip-link {
+        position: fixed;
+        z-index: 20;
+        top: 0.75rem;
+        left: 0.75rem;
+        padding: 0.65rem 1rem;
+        transform: translateY(-160%);
+        border-radius: 999px;
+        background: var(--white);
+        color: var(--sage-dark);
+      }
+
+      .skip-link:focus {
+        transform: translateY(0);
+      }
+
+      .site-header {
+        position: sticky;
+        z-index: 10;
+        top: 0;
+        border-bottom: 1px solid rgb(67 101 72 / 8%);
+        background: rgb(251 249 245 / 92%);
+        backdrop-filter: blur(16px);
+      }
+
+      .header-inner,
+      .container {
+        width: min(1120px, calc(100% - 2.5rem));
+        margin-inline: auto;
+      }
+
+      .header-inner {
+        min-height: 76px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+      }
+
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.7rem;
+        line-height: 1.15;
+      }
+
+      .brand-mark {
+        display: grid;
+        width: 42px;
+        height: 42px;
+        place-items: center;
+        border-radius: 50%;
+        background: var(--honey-pale);
+        font-size: 1.35rem;
+      }
+
+      .brand-name {
+        display: block;
+        color: var(--sage);
+        font: 700 1.08rem var(--display);
+      }
+
+      .brand-tag {
+        display: block;
+        margin-top: 0.2rem;
+        color: #8a641c;
+        font: 700 0.63rem var(--display);
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+
+      .site-nav {
+        display: flex;
+        align-items: center;
+        gap: 0.2rem;
+      }
+
+      .site-nav a {
+        padding: 0.65rem 0.8rem;
+        border-radius: 999px;
+        color: var(--muted);
+        font-size: 0.86rem;
+        font-weight: 700;
+        transition: background 160ms ease, color 160ms ease;
+      }
+
+      .site-nav a:hover {
+        background: var(--sage-pale);
+        color: var(--sage-dark);
+      }
+
+      .button {
+        display: inline-flex;
+        min-height: 46px;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        padding: 0.7rem 1.2rem;
+        border: 0;
+        border-radius: 999px;
+        background: var(--sage);
+        box-shadow: 0 5px 14px rgb(67 101 72 / 18%);
+        color: var(--white);
+        cursor: pointer;
+        font: 700 0.88rem var(--display);
+        transition: transform 160ms ease, background 160ms ease;
+      }
+
+      .button:hover {
+        transform: translateY(-2px);
+        background: var(--sage-dark);
+      }
+
+      .button-secondary {
+        border: 1px solid var(--line);
+        background: var(--white);
+        box-shadow: none;
+        color: var(--ink);
+      }
+
+      .button-secondary:hover {
+        background: var(--cream);
+        color: var(--sage-dark);
+      }
+
+      .menu-toggle {
+        display: none;
+        width: 44px;
+        height: 44px;
+        border: 1px solid var(--line);
+        border-radius: 50%;
+        background: var(--white);
+        color: var(--sage-dark);
+        cursor: pointer;
+        font-size: 1.2rem;
+      }
+
+      .hero {
+        position: relative;
+        overflow: hidden;
+        padding: 4.2rem 0 5rem;
+        background:
+          radial-gradient(ellipse at 82% 25%, rgb(253 190 80 / 14%), transparent 29%),
+          linear-gradient(180deg, #f8f6f0, var(--paper));
+      }
+
+      .hero::before,
+      .hero::after {
+        position: absolute;
+        z-index: 0;
+        color: #d7b86f;
+        content: "✳";
+        font-size: 2rem;
+        opacity: 0.55;
+      }
+
+      .hero::before {
+        top: 3rem;
+        left: 6%;
+      }
+
+      .hero::after {
+        right: 7%;
+        bottom: 3rem;
+        color: #87a487;
+        font-size: 1.5rem;
+      }
+
+      .hero-grid {
+        position: relative;
+        z-index: 1;
+        display: grid;
+        grid-template-columns: 1.08fr 0.82fr;
+        align-items: center;
+        gap: clamp(2.5rem, 7vw, 6rem);
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.45rem;
+        margin: 0 0 1rem;
+        color: #805c16;
+        font: 700 0.73rem var(--display);
+        letter-spacing: 0.13em;
+        text-transform: uppercase;
+      }
+
+      .eyebrow::before {
+        width: 22px;
+        height: 2px;
+        background: var(--honey);
+        content: "";
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      p {
+        margin-top: 0;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4 {
+        font-family: var(--display);
+        line-height: 1.2;
+      }
+
+      h1 {
+        max-width: 680px;
+        margin-bottom: 1.1rem;
+        font-size: clamp(2.8rem, 5.7vw, 4.55rem);
+        letter-spacing: -0.055em;
+      }
+
+      h1 em {
+        color: var(--sage);
+        font-style: normal;
+      }
+
+      .hero-copy {
+        max-width: 590px;
+        margin-bottom: 1.5rem;
+        color: var(--muted);
+        font-size: 1.08rem;
+        line-height: 1.8;
+      }
+
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.7rem;
+        margin-bottom: 1.7rem;
+      }
+
+      .countdown {
+        max-width: 460px;
+        padding: 1rem;
+        border: 1px solid rgb(67 101 72 / 7%);
+        border-radius: 18px;
+        background: var(--white);
+        box-shadow: var(--shadow);
+      }
+
+      .countdown-label {
+        margin: 0 0 0.65rem;
+        color: #805c16;
+        font: 700 0.75rem var(--display);
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      .countdown-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 0.5rem;
+      }
+
+      .countdown-cell {
+        padding: 0.55rem 0.25rem;
+        border-radius: 12px;
+        background: var(--cream);
+        text-align: center;
+      }
+
+      .countdown-value {
+        display: block;
+        color: var(--sage);
+        font: 700 1.55rem var(--display);
+        font-variant-numeric: tabular-nums;
+      }
+
+      .countdown-unit {
+        color: var(--muted);
+        font-size: 0.69rem;
+        font-weight: 700;
+        text-transform: uppercase;
+      }
+
+      .countdown-note {
+        margin: 0;
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+
+      .photo-wrap {
+        position: relative;
+        max-width: 410px;
+        justify-self: center;
+      }
+
+      .photo-wrap::before {
+        position: absolute;
+        top: -15px;
+        right: -14px;
+        z-index: 1;
+        padding: 0.55rem 0.85rem;
+        transform: rotate(4deg);
+        border-radius: 999px;
+        background: var(--honey);
+        color: #684800;
+        content: "✦ 12 months of sunshine";
+        font: 700 0.73rem var(--display);
+        box-shadow: 0 4px 10px rgb(78 62 38 / 12%);
+      }
+
+      .hero-photo {
+        position: relative;
+        overflow: hidden;
+        aspect-ratio: 4 / 4.8;
+        padding: 0.65rem;
+        border-radius: 30px;
+        background: var(--white);
+        box-shadow: 0 18px 48px rgb(78 62 38 / 15%);
+        transform: rotate(1.5deg);
+      }
+
+      .hero-photo img {
+        width: 100%;
+        height: 100%;
+        border-radius: 22px;
+        object-fit: cover;
+      }
+
+      .photo-caption {
+        position: absolute;
+        right: 0.65rem;
+        bottom: 0.65rem;
+        left: 0.65rem;
+        padding: 3.2rem 1rem 1rem;
+        border-radius: 0 0 22px 22px;
+        background: linear-gradient(transparent, rgb(22 33 23 / 76%));
+        color: var(--white);
+        transform: rotate(-1.5deg);
+      }
+
+      .photo-caption strong {
+        display: block;
+        font: 600 1.15rem var(--display);
+      }
+
+      .photo-caption span {
+        color: #e0ead9;
+        font-size: 0.83rem;
+      }
+
+      .section {
+        padding: 5rem 0;
+      }
+
+      .section-tint {
+        background: #f5f3ef;
+      }
+
+      .section-heading {
+        max-width: 670px;
+        margin: 0 auto 2.4rem;
+        text-align: center;
+      }
+
+      .section-heading .eyebrow {
+        justify-content: center;
+      }
+
+      .section-heading .eyebrow::after {
+        width: 22px;
+        height: 2px;
+        background: var(--honey);
+        content: "";
+      }
+
+      .section-heading h2 {
+        margin-bottom: 0.65rem;
+        font-size: clamp(1.9rem, 3.5vw, 2.65rem);
+        letter-spacing: -0.04em;
+      }
+
+      .section-heading p {
+        margin-bottom: 0;
+        color: var(--muted);
+      }
+
+      .memory-grid,
+      .detail-grid,
+      .gift-grid {
+        display: grid;
+        gap: 1rem;
+      }
+
+      .memory-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+
+      .memory-card {
+        padding: 0.65rem;
+        border-radius: 18px;
+        background: var(--white);
+        box-shadow: 0 5px 20px rgb(78 62 38 / 5%);
+        transition: transform 180ms ease, box-shadow 180ms ease;
+      }
+
+      .memory-card:hover {
+        transform: translateY(-4px);
+        box-shadow: var(--shadow);
+      }
+
+      .memory-image {
+        position: relative;
+        overflow: hidden;
+        aspect-ratio: 1 / 1;
+        margin-bottom: 0.85rem;
+        border-radius: 13px;
+        background: var(--cream-deep);
+      }
+
+      .memory-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 300ms ease;
+      }
+
+      .memory-card:hover .memory-image img {
+        transform: scale(1.04);
+      }
+
+      .month-tag {
+        position: absolute;
+        top: 0.65rem;
+        left: 0.65rem;
+        padding: 0.3rem 0.65rem;
+        border-radius: 999px;
+        background: rgb(255 255 255 / 92%);
+        color: var(--sage-dark);
+        font: 700 0.7rem var(--display);
+      }
+
+      .memory-card h3 {
+        margin: 0 0 0.35rem;
+        font-size: 1.03rem;
+      }
+
+      .memory-card p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 0.88rem;
+      }
+
+      .detail-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        margin-bottom: 2.5rem;
+      }
+
+      .detail-card,
+      .schedule,
+      .gift-card,
+      .rsvp-card {
+        border: 1px solid rgb(67 101 72 / 7%);
+        border-radius: 22px;
+        background: var(--white);
+        box-shadow: var(--shadow);
+      }
+
+      .detail-card {
+        padding: 1.7rem;
+        text-align: center;
+      }
+
+      .detail-icon,
+      .gift-icon {
+        display: grid;
+        width: 54px;
+        height: 54px;
+        margin: 0 auto 1rem;
+        place-items: center;
+        border-radius: 50%;
+        background: var(--sage-pale);
+        font-size: 1.45rem;
+      }
+
+      .detail-card:nth-child(2) .detail-icon {
+        background: var(--honey-pale);
+      }
+
+      .detail-card:nth-child(3) .detail-icon {
+        background: #f8e9e1;
+      }
+
+      .detail-card h3 {
+        margin-bottom: 0.35rem;
+        font-size: 1.15rem;
+      }
+
+      .detail-card strong {
+        display: block;
+        color: var(--sage);
+        font-size: 0.97rem;
+      }
+
+      .detail-card p {
+        margin: 0.35rem 0 0;
+        color: var(--muted);
+        font-size: 0.88rem;
+      }
+
+      .schedule {
+        max-width: 850px;
+        margin: 0 auto;
+        padding: clamp(1.2rem, 4vw, 2.2rem);
+        background: var(--cream);
+        box-shadow: none;
+      }
+
+      .schedule h3 {
+        margin-bottom: 1.3rem;
+        text-align: center;
+        font-size: 1.45rem;
+      }
+
+      .schedule-list {
+        display: grid;
+        gap: 0.7rem;
+      }
+
+      .schedule-item {
+        display: grid;
+        grid-template-columns: 100px 1fr;
+        align-items: start;
+        gap: 1rem;
+        padding: 1rem;
+        border-radius: 15px;
+        background: var(--white);
+      }
+
+      .schedule-time {
+        display: inline-block;
+        padding: 0.4rem 0.55rem;
+        border-radius: 999px;
+        background: var(--sage-pale);
+        color: var(--sage-dark);
+        text-align: center;
+        font: 700 0.78rem var(--display);
+      }
+
+      .schedule-item:nth-child(2) .schedule-time,
+      .schedule-item:nth-child(4) .schedule-time {
+        background: var(--honey-pale);
+        color: #805c16;
+      }
+
+      .schedule-item h4 {
+        margin: 0 0 0.25rem;
+        font-size: 1rem;
+      }
+
+      .schedule-item p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 0.87rem;
+      }
+
+      .gift-note {
+        max-width: 900px;
+        margin: 0 auto 1.3rem;
+        padding: clamp(1.5rem, 4vw, 2.5rem);
+        border-radius: 24px;
+        background: var(--honey-pale);
+        text-align: center;
+      }
+
+      .gift-note h2 {
+        margin-bottom: 0.65rem;
+        font-size: clamp(1.55rem, 3vw, 2rem);
+      }
+
+      .gift-note p {
+        max-width: 720px;
+        margin: 0 auto 0.7rem;
+        color: var(--muted);
+      }
+
+      .gift-note strong {
+        color: var(--sage-dark);
+      }
+
+      .gift-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .gift-card {
+        padding: 1.45rem;
+        box-shadow: 0 5px 20px rgb(78 62 38 / 5%);
+      }
+
+      .gift-card .gift-icon {
+        width: 46px;
+        height: 46px;
+        margin: 0 0 0.9rem;
+        border-radius: 14px;
+        font-size: 1.25rem;
+      }
+
+      .gift-card h3 {
+        margin-bottom: 0.4rem;
+        font-size: 1.05rem;
+      }
+
+      .gift-card p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+
+      .rsvp-shell {
+        max-width: 800px;
+        margin: 0 auto;
+      }
+
+      .rsvp-card {
+        padding: clamp(1.2rem, 4vw, 2.3rem);
+      }
+
+      .form-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1rem;
+      }
+
+      .field {
+        display: grid;
+        gap: 0.4rem;
+      }
+
+      .field-full {
+        grid-column: 1 / -1;
+      }
+
+      .field label,
+      .fieldset legend {
+        color: var(--ink);
+        font: 700 0.82rem var(--display);
+      }
+
+      .field input,
+      .field select,
+      .field textarea {
+        width: 100%;
+        min-height: 48px;
+        padding: 0.7rem 0.85rem;
+        border: 1px solid #ded9ce;
+        border-radius: 12px;
+        background: #fffefa;
+        color: var(--ink);
+      }
+
+      .field textarea {
+        min-height: 105px;
+        resize: vertical;
+      }
+
+      .field input:focus,
+      .field select:focus,
+      .field textarea:focus {
+        border-color: var(--sage);
+        outline: 3px solid rgb(67 101 72 / 15%);
+      }
+
+      .fieldset {
+        min-width: 0;
+        margin: 0;
+        padding: 0;
+        border: 0;
+      }
+
+      .fieldset legend {
+        margin-bottom: 0.55rem;
+      }
+
+      .choice-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.6rem;
+      }
+
+      .choice {
+        display: inline-flex;
+        min-height: 42px;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 0.5rem 0.75rem;
+        border-radius: 999px;
+        background: var(--cream);
+        cursor: pointer;
+        font-size: 0.85rem;
+      }
+
+      .choice input,
+      .check-row input {
+        accent-color: var(--sage);
+      }
+
+      .check-row {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.55rem;
+        color: var(--muted);
+        font-size: 0.88rem;
+      }
+
+      .check-row input {
+        width: 18px;
+        height: 18px;
+        flex: none;
+        margin-top: 0.15rem;
+      }
+
+      .form-footer {
+        display: grid;
+        justify-items: center;
+        gap: 0.7rem;
+        margin-top: 1rem;
+        text-align: center;
+      }
+
+      .form-status {
+        min-height: 1.4em;
+        margin: 0;
+        color: var(--sage-dark);
+        font-size: 0.9rem;
+        font-weight: 700;
+      }
+
+      .form-status[data-state="error"] {
+        color: #a1382d;
+      }
+
+      .footer {
+        padding: 3rem 1.25rem;
+        background: #f1efe9;
+        text-align: center;
+      }
+
+      .footer-icons {
+        margin-bottom: 0.8rem;
+        font-size: 1.4rem;
+        letter-spacing: 0.35rem;
+      }
+
+      .footer h2 {
+        margin-bottom: 0.55rem;
+        font-size: 1.35rem;
+      }
+
+      .footer p {
+        max-width: 600px;
+        margin: 0 auto 1.2rem;
+        color: var(--muted);
+      }
+
+      .copyright {
+        color: #777d73;
+        font-size: 0.75rem;
+      }
+
+      [hidden] {
+        display: none !important;
+      }
+
+      @media (max-width: 920px) {
+        .site-nav {
+          gap: 0;
+        }
+
+        .site-nav a {
+          padding-inline: 0.55rem;
+          font-size: 0.78rem;
+        }
+
+        .header-cta {
+          display: none;
+        }
+
+        .hero-grid {
+          grid-template-columns: 1.05fr 0.8fr;
+          gap: 2rem;
+        }
+
+        .memory-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 700px) {
+        html {
+          scroll-padding-top: 5rem;
+        }
+
+        .header-inner,
+        .container {
+          width: min(100% - 2rem, 560px);
+        }
+
+        .header-inner {
+          min-height: 68px;
+        }
+
+        .menu-toggle {
+          display: block;
+        }
+
+        .site-nav {
+          position: absolute;
+          top: calc(100% + 1px);
+          right: 0;
+          left: 0;
+          display: none;
+          align-items: stretch;
+          padding: 0.65rem 1rem 1rem;
+          border-bottom: 1px solid var(--line);
+          background: var(--paper);
+          box-shadow: 0 12px 20px rgb(78 62 38 / 7%);
+        }
+
+        .site-nav.is-open {
+          display: grid;
+        }
+
+        .site-nav a {
+          padding: 0.75rem;
+          font-size: 0.9rem;
+        }
+
+        .hero {
+          padding: 3.2rem 0 3.5rem;
+        }
+
+        .hero-grid {
+          grid-template-columns: 1fr;
+          gap: 2.3rem;
+        }
+
+        .hero-content {
+          text-align: center;
+        }
+
+        .hero-content .eyebrow,
+        .hero-actions {
+          justify-content: center;
+        }
+
+        .hero-copy,
+        .countdown {
+          margin-inline: auto;
+        }
+
+        .photo-wrap {
+          width: min(80%, 340px);
+        }
+
+        .section {
+          padding: 3.7rem 0;
+        }
+
+        .detail-grid,
+        .gift-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .detail-card {
+          padding: 1.35rem;
+        }
+      }
+
+      @media (max-width: 480px) {
+        h1 {
+          font-size: clamp(2.55rem, 12vw, 3.35rem);
+        }
+
+        .hero-actions .button {
+          width: 100%;
+        }
+
+        .memory-grid {
+          gap: 0.7rem;
+        }
+
+        .memory-card {
+          padding: 0.45rem;
+        }
+
+        .memory-card h3 {
+          font-size: 0.9rem;
+        }
+
+        .memory-card p {
+          font-size: 0.78rem;
+          line-height: 1.45;
+        }
+
+        .schedule-item {
+          grid-template-columns: 1fr;
+          gap: 0.5rem;
+        }
+
+        .schedule-time {
+          justify-self: start;
+        }
+
+        .form-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .field-full {
+          grid-column: auto;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          scroll-behavior: auto !important;
+          transition-duration: 0.01ms !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" id="top">
+      <div class="header-inner">
+        <a class="brand" href="#top" aria-label="Leo's first birthday home">
+          <span class="brand-mark" aria-hidden="true">🎂</span>
+          <span>
+            <span class="brand-name">Leo is ONE!</span>
+            <span class="brand-tag">Wild &amp; ONEderful</span>
+          </span>
+        </a>
+        <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+          <a href="#story">Our story</a>
+          <a href="#memories">Memories</a>
+          <a href="#details">Party details</a>
+          <a href="#gifts">Gifts</a>
+          <a href="#rsvp">RSVP</a>
+        </nav>
+        <a class="button header-cta" href="#rsvp">✦ RSVP</a>
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-controls="site-nav"
+          aria-expanded="false"
+        >☰</button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="story" aria-labelledby="hero-title">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <p class="eyebrow">Our little adventurer turns one</p>
+            <h1 id="hero-title">One whole year of <em>giggles</em>, tiny steps &amp; big wonders.</h1>
+            <p class="hero-copy">
+              A whole year of sunny smiles, sweet baby babble, and boundless joy.
+              Come celebrate Leo's very first trip around the sun with us!
+            </p>
+            <div class="hero-actions">
+              <a class="button" href="#rsvp">💌 Save your spot</a>
+              <a class="button button-secondary" href="#details">Explore the party</a>
+            </div>
+            <div class="countdown" data-event-date="" aria-live="polite">
+              <p class="countdown-label">🎈 Counting down to the big day</p>
+              <p class="countdown-note" id="countdown-note">Party date coming soon!</p>
+              <div class="countdown-grid" id="countdown-grid" hidden>
+                <div class="countdown-cell"><span class="countdown-value" id="days">00</span><span class="countdown-unit">Days</span></div>
+                <div class="countdown-cell"><span class="countdown-value" id="hours">00</span><span class="countdown-unit">Hours</span></div>
+                <div class="countdown-cell"><span class="countdown-value" id="minutes">00</span><span class="countdown-unit">Mins</span></div>
+                <div class="countdown-cell"><span class="countdown-value" id="seconds">00</span><span class="countdown-unit">Secs</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="photo-wrap">
+            <div class="hero-photo">
+              <img
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXn8TMiZ3c_ICFzg_EBmopPre2NChR5N6G-XFo4TCGVESv5KuXxUFR6VjACJ_Cj3CqUELkSn46gPDkSLagcI-jZr2aG0SOWqTZD64bwLQqrhCDScohq8KonXWDcArdc9CQufb5oF2eG4v3ws5mz0JoXzdfBWXyhpN7EZt1YF3P-3XVrNr1a6wLGU-XS-RDLov9XleS-NmJIxF0AK_gUBn0dotBRJb2n1tbvAm5F74"
+                alt="Leo smiling in the garden"
+                fetchpriority="high"
+              />
+              <div class="photo-caption">
+                <strong>Leo Alexander • One year old</strong>
+                <span>Ready to roar into toddlerhood!</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="memories" aria-labelledby="memories-title">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Little moments, big memories</p>
+            <h2 id="memories-title">Leo's wonderful year of growing</h2>
+            <p>From belly laughs to brave first steps, here's a little peek at the magic of year one.</p>
+          </div>
+          <div class="memory-grid">
+            <article class="memory-card">
+              <div class="memory-image">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDkycrMjjTpOvoVYc2Lc8wQ9DM13dsak8pbj1_gPUjNuIaKdLYDwVRafHLcwEfHe2XmwPomxgwZz9PFOURwyphG2yT4sSydoXOAGcESFBnKo7dYBeu1i4kLgxTPgGFuodcJbXF5ZxjPsIJgYfxMJMRXeZn3WPCX7tL2HlxJTCwnDHSM5q6-VGldEUCTg85gnsPy23gejGPGuBhrzFgWP6wSDhleL9N4zCahk0iZgk" alt="Baby Leo laughing on a soft blanket" loading="lazy" />
+                <span class="month-tag">3 months</span>
+              </div>
+              <h3>First belly laugh</h3>
+              <p>Papa's duck noises turned into the sweetest giggles.</p>
+            </article>
+            <article class="memory-card">
+              <div class="memory-image">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcs1U-9WP2M3PcDAyMdRC5kqXaEwk7Ww7v_f-IGd6TXiE2HL8_Wm49OV4d9fX9AsFxW_ozlMWwklUiDb9lp110CTl9Hfhl9O4YihQHuWedX1ZdMpZNQIsviTDC2II3p0x5PDFRxUFV3nJf7xNA63aSnS31iO36DmFqz3riDFVJgMWmWeffb8S-pMOd2n_FzYXNqewFX9eYGEAgxA5VQLmutLqG5j0FQNBjHQFbY7M" alt="Leo enjoying his first taste of sweet potato" loading="lazy" />
+                <span class="month-tag">6 months</span>
+              </div>
+              <h3>Sweet potato feast</h3>
+              <p>His first taste of solids came with an orange mustache.</p>
+            </article>
+            <article class="memory-card">
+              <div class="memory-image">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1QGnDI59VoBS6Z94dkAwadOriQeNxygPDFWLCW3Oa2mt6PjfIg5GaaNOW2gc8GFjWVXFLVb4PSksk6rK2Gjn42dTQjZZbFWWfEeS4VwkQ3AAO20KY3V-m5ilDIaWztJv78pAzbpTG4pzhJjCw80-8xrJIBZ9Ss9bppcJr-KBtnsOAMOOwRniQxk19OiayZm5ivhkrUyvzmIkazK5RanwWhVspNNyTLKWBVgjSaI0" alt="Leo pulling himself up to stand" loading="lazy" />
+                <span class="month-tag">9 months</span>
+              </div>
+              <h3>Living room cruiser</h3>
+              <p>Rugs became racetracks, and every table was a handrail.</p>
+            </article>
+            <article class="memory-card">
+              <div class="memory-image">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCieGT87J-uvdZk253exuK9t6fq-OGNSocA-tUp3dcNao_y16AjZsQzTMU-HYeyWhNrYPjsRcKarO6NJfUdyrp_TtAGVXgy3qfupbwrrVpveS_LO1rGGJ8UBWaTvOV6PsOiBsX66xhgrtvPi0bWHkz5SATTBvPMRdpXy-xSWDFHEKRwfrhDpuUAMF0qjepw-DqT8sI7VH9gWIs8QJ0xKqP12axChg2z5SMGazoR0b0" alt="Leo clapping in the sunshine" loading="lazy" />
+                <span class="month-tag">12 months</span>
+              </div>
+              <h3>Ready for cake</h3>
+              <p>Clapping, dancing, and very ready for a little frosting.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-tint" id="details" aria-labelledby="details-title">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">The party plan</p>
+            <h2 id="details-title">A little guide to the big day</h2>
+            <p>We're putting the finishing touches on our celebration. Check back soon for the details!</p>
+          </div>
+          <div class="detail-grid">
+            <article class="detail-card">
+              <span class="detail-icon" aria-hidden="true">📅</span>
+              <h3>When</h3>
+              <strong>Date to be announced</strong>
+              <p>Party time to follow</p>
+            </article>
+            <article class="detail-card">
+              <span class="detail-icon" aria-hidden="true">📍</span>
+              <h3>Where</h3>
+              <strong>Venue to be announced</strong>
+              <p>We'll share directions soon</p>
+            </article>
+            <article class="detail-card">
+              <span class="detail-icon" aria-hidden="true">🌼</span>
+              <h3>What to wear</h3>
+              <strong>Pastel &amp; playful</strong>
+              <p>Comfy shoes for little adventures</p>
+            </article>
+          </div>
+
+          <div class="schedule">
+            <h3>✨ Sample itinerary · update before sharing</h3>
+            <div class="schedule-list">
+              <article class="schedule-item">
+                <span class="schedule-time">2:00 PM</span>
+                <div><h4>Welcome &amp; something yummy</h4><p>Settle in, say hello, and enjoy some snacks together.</p></div>
+              </article>
+              <article class="schedule-item">
+                <span class="schedule-time">2:30 PM</span>
+                <div><h4>Playtime &amp; bubbles</h4><p>A little room to roam, play, and make new friends.</p></div>
+              </article>
+              <article class="schedule-item">
+                <span class="schedule-time">3:30 PM</span>
+                <div><h4>The big cake moment</h4><p>Gather round for birthday wishes and a very first cake smash.</p></div>
+              </article>
+              <article class="schedule-item">
+                <span class="schedule-time">4:15 PM</span>
+                <div><h4>A sweet treat</h4><p>Let's enjoy a little something sweet and celebrate together.</p></div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="gifts" aria-labelledby="gifts-title">
+        <div class="container">
+          <div class="gift-note">
+            <span class="gift-icon" aria-hidden="true">📚</span>
+            <h2 id="gifts-title">A little note about gifts</h2>
+            <p>
+              Your presence is the best present. If you'd like to bring something for Leo,
+              we'd love a copy of <strong>your favorite childhood storybook</strong> with a
+              note inside for his keepsake shelf.
+            </p>
+            <strong>With love, Leo's family</strong>
+          </div>
+          <div class="gift-grid">
+            <article class="gift-card">
+              <span class="gift-icon" aria-hidden="true">📖</span>
+              <h3>Stories to treasure</h3>
+              <p>Favorite board books, bedtime stories, and well-loved classics.</p>
+            </article>
+            <article class="gift-card">
+              <span class="gift-icon" aria-hidden="true">🪵</span>
+              <h3>Little things to explore</h3>
+              <p>Simple, sturdy toys made for curious hands and growing minds.</p>
+            </article>
+            <article class="gift-card">
+              <span class="gift-icon" aria-hidden="true">💛</span>
+              <h3>Just being here</h3>
+              <p>Sharing a hug, a laugh, and a happy memory means the world to us.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-tint" id="rsvp" aria-labelledby="rsvp-title">
+        <div class="container rsvp-shell">
+          <div class="section-heading">
+            <p class="eyebrow">We hope you can make it</p>
+            <h2 id="rsvp-title">RSVP for Leo's first birthday</h2>
+            <p>Let us know if you'll join us. We can't wait to celebrate together!</p>
+          </div>
+          <div class="rsvp-card">
+            <form id="rsvp-form">
+              <div class="form-grid">
+                <fieldset class="fieldset field-full">
+                  <legend>Will you be celebrating with us?</legend>
+                  <div class="choice-row">
+                    <label class="choice"><input name="attendance" type="radio" value="attending" checked /> Joyfully attending!</label>
+                    <label class="choice"><input name="attendance" type="radio" value="declined" /> Celebrating from afar</label>
+                  </div>
+                </fieldset>
+                <div class="field">
+                  <label for="guest-name">Your name *</label>
+                  <input id="guest-name" name="name" autocomplete="name" placeholder="First and last name" required />
+                </div>
+                <div class="field">
+                  <label for="guest-email">Email address *</label>
+                  <input id="guest-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+                </div>
+                <div class="field">
+                  <label for="adult-count">Adults</label>
+                  <select id="adult-count" name="adults">
+                    <option value="1">1 adult</option><option value="2" selected>2 adults</option><option value="3">3 adults</option><option value="4">4+ adults</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="child-count">Children</label>
+                  <select id="child-count" name="children">
+                    <option value="0">No children</option><option value="1" selected>1 child</option><option value="2">2 children</option><option value="3">3+ children</option>
+                  </select>
+                </div>
+                <label class="check-row field-full"><input type="checkbox" name="highchair" value="yes" /> Please reserve a highchair or booster seat.</label>
+                <fieldset class="fieldset field-full">
+                  <legend>Dietary needs</legend>
+                  <div class="choice-row">
+                    <label class="choice"><input type="checkbox" name="dietary" value="peanut-free" /> Nut-free</label>
+                    <label class="choice"><input type="checkbox" name="dietary" value="dairy-free" /> Dairy-free</label>
+                    <label class="choice"><input type="checkbox" name="dietary" value="gluten-free" /> Gluten-free</label>
+                    <label class="choice"><input type="checkbox" name="dietary" value="vegetarian" /> Vegetarian</label>
+                  </div>
+                </fieldset>
+                <div class="field field-full">
+                  <label for="song-request">A song for the dance floor</label>
+                  <input id="song-request" name="song" placeholder="What's Leo's birthday jam?" />
+                </div>
+                <div class="field field-full">
+                  <label for="guest-note">A little note for Leo</label>
+                  <textarea id="guest-note" name="message" placeholder="A birthday wish, a favorite memory, or a few loving words..."></textarea>
+                </div>
+              </div>
+              <div class="form-footer">
+                <button class="button" type="submit">💌 Send your RSVP</button>
+                <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+              </div>
+            </form>
+            <div id="rsvp-success" hidden>
+              <h3>Thank you! You're on the list 💛</h3>
+              <p>We can't wait to celebrate with you.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-icons" aria-hidden="true">✦ 🦁 ♥</div>
+      <h2>Thank you for being part of Leo's first chapter</h2>
+      <p>With big love from Leo's family. We can't wait to make a little magic together!</p>
+      <span class="copyright">Wild &amp; ONEderful • Made with love</span>
+    </footer>
+
+    <script>
+      const menuToggle = document.getElementById("menu-toggle");
+      const siteNav = document.getElementById("site-nav");
+
+      menuToggle.addEventListener("click", () => {
+        const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+        menuToggle.setAttribute("aria-expanded", String(!isOpen));
+        menuToggle.setAttribute("aria-label", isOpen ? "Open navigation menu" : "Close navigation menu");
+        siteNav.classList.toggle("is-open", !isOpen);
+      });
+
+      siteNav.addEventListener("click", (event) => {
+        if (event.target.closest("a")) {
+          menuToggle.setAttribute("aria-expanded", "false");
+          menuToggle.setAttribute("aria-label", "Open navigation menu");
+          siteNav.classList.remove("is-open");
+        }
+      });
+
+      const countdown = document.querySelector(".countdown");
+      const countdownTarget = Date.parse(countdown.dataset.eventDate);
+      const countdownGrid = document.getElementById("countdown-grid");
+      const countdownNote = document.getElementById("countdown-note");
+
+      if (Number.isFinite(countdownTarget)) {
+        countdownGrid.hidden = false;
+        countdownNote.hidden = true;
+
+        const updateCountdown = () => {
+          const remaining = Math.max(0, countdownTarget - Date.now());
+          const values = {
+            days: Math.floor(remaining / 86400000),
+            hours: Math.floor((remaining % 86400000) / 3600000),
+            minutes: Math.floor((remaining % 3600000) / 60000),
+            seconds: Math.floor((remaining % 60000) / 1000),
+          };
+
+          Object.entries(values).forEach(([unit, value]) => {
+            document.getElementById(unit).textContent = String(value).padStart(2, "0");
+          });
+        };
+
+        updateCountdown();
+        window.setInterval(updateCountdown, 1000);
+      }
+
+      const rsvpForm = document.getElementById("rsvp-form");
+      const formStatus = document.getElementById("form-status");
+      const rsvpSuccess = document.getElementById("rsvp-success");
+      const RSVP_ENDPOINT = "";
+
+      rsvpForm.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        formStatus.dataset.state = "";
+
+        if (!RSVP_ENDPOINT) {
+          formStatus.dataset.state = "error";
+          formStatus.textContent = "RSVPs aren't connected yet. Please check back soon.";
+          return;
+        }
+
+        const submitButton = rsvpForm.querySelector('button[type="submit"]');
+        submitButton.disabled = true;
+        formStatus.textContent = "Sending your RSVP…";
+
+        try {
+          const response = await fetch(RSVP_ENDPOINT, {
+            method: "POST",
+            body: new FormData(rsvpForm),
+            headers: { Accept: "application/json" },
+          });
+
+          if (!response.ok) {
+            throw new Error(`RSVP request failed with status ${response.status}`);
+          }
+
+          rsvpForm.hidden = true;
+          rsvpSuccess.hidden = false;
+        } catch (error) {
+          console.error("Unable to submit the RSVP.", error);
+          formStatus.dataset.state = "error";
+          formStatus.textContent = "We couldn't send that just now. Please try again.";
+          submitButton.disabled = false;
+        }
+      });
+    </script>
+  </body>
+</html>
